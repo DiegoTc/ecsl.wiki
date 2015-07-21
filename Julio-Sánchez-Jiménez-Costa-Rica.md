@@ -11,3 +11,6 @@ Entre los aportes y contribuciones al software libre, puedo mencionar los siguie
 * Estoy trabajando en un sitio en wordpress para ofrecer material creado por mí, el cual se puede encontrar en el siguiente link https://jsnchzjmnz.wordpress.com/
 * También puedo mencionar, que tengo el agrado de haber participado en el V Encuentro Centroamericano de Software Libre realizado en San Ignacio, Belize. Adjunto en el correo el certificado del mismo. Además adjunto un certificado de participación en el día de la libertad de software, la fecha es antigua y va dirigida a otra actividad, pero por motivo de vacaciones en la universidad se me dificulta conseguir uno nuevo.
 * Me gustaría participar en este encuentro, aunque por detalles económicos se me hace difícil cubrir los gastos, esta beca me abriría una posibilidad para poder asistir.
+
+Carta: https://drive.google.com/file/d/0B73UFFcF-_ZSY3NpU3RnamVpUGdCNTZMTVZ1Q1BBZmlZRzZv/view?usp=sharing
+Diploma: https://drive.google.com/file/d/0B73UFFcF-_ZSV1prNXFGTUVtcEJQQlFBZ1NSdW4xNkc2dVFB/view?usp=sharing
