@@ -28,9 +28,10 @@ Otros conocimientos: Manejo intermedio de GNU/Linux y shell bash.
 Voluntaria en TECHO EL SALVADOR Enero 2015-Presente.
 
 ### Participación y difusión de Software Libre
-
 • Miembro de la Comunidad de Usuarios de Software y Hardware Libre FMOCC.
+
 • Participación de FLISOL 2015 en Universidad Centroamericana José Simeón Cañas, El Salvador.
+
 • Proyecto electrónico: Encendido través de android y arduino.
 
 Curriculum: https://drive.google.com/file/d/0B73UFFcF-_ZSaEVkeThRR0pwOWNiUnNLWWtDSWQxVEJoVDdN/view?usp=sharing
