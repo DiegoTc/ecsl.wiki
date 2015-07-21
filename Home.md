@@ -1,1 +1,1 @@
-Welcome to the ecsl wiki!
+Participantes del ECSL para becas
