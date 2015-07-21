@@ -1,0 +1,2 @@
+# Luis Eduardo De Leon Garcia
+Recién he terminado mis estudios de redes informáticas y en mi lugar de trabajo he implementado un pequeño servidor en Zentyal y en algunos de los equipos tengo instalado UBUNTU, trabajo para la Alcaldía Municipal de Santiago Texacuangos, San Salvador, El Salvador y me gustaria saber como puedo hacer para aplicar a una de estas becas
